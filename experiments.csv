@@ -1,0 +1,39 @@
+﻿Deney ID,Yoğunluk,Filtre,Segmentasyon,Morfoloji,Parametre,Sayım,Count MAE
+E01,Original,None,Otsu,None,-,Connected Components,687.4
+E02,Contrast Stretching,None,Otsu,None,-,Connected Components,687.4
+E03,Histogram Equalization,None,Otsu,None,-,Connected Components,26244.6
+E04,CLAHE,None,Otsu,None,-,Connected Components,590.4
+E05,Original,No Filter,Otsu,None,-,Connected Components,687.4
+E06,Original,Gaussian 3x3,Otsu,None,-,Connected Components,138.1
+E07,Original,Gaussian 5x5,Otsu,None,-,Connected Components,76.8
+E08,Original,Median 3x3,Otsu,None,-,Connected Components,165.1
+E09,Original,Sharpening,Otsu,None,-,Connected Components,3166.4
+E10,Original,None,Fixed,None,20,Connected Components,643.3
+E11,Original,None,Otsu,None,-,Connected Components,687.4
+E12,Original,None,Adaptive,None,"Block=51, C=-2",Connected Components,51028.4
+E13,Original,None,Fixed (20),Erosion,3x3,Connected Components,326.8
+E14,Original,None,Fixed (20),Dilation,3x3,Connected Components,134.1
+E15,Original,None,Fixed (20),Opening,3x3,Connected Components,64.4
+E16,Original,None,Fixed (20),Closing,3x3,Connected Components,392.1
+E17,Original,None,Fixed (20),Erosion,5x5,Connected Components,130.3
+E18,Original,None,Fixed (20),Dilation,5x5,Connected Components,41.0
+E19,Original,None,Fixed (20),Opening,5x5,Connected Components,35.7
+E20,Original,None,Fixed (20),Closing,5x5,Connected Components,175.4
+E21,Original,None,Fixed (20),Opening + Closing,3x3,Connected Components,33.8
+E22,Original,None,Fixed (20),Closing + Opening,3x3,Connected Components,17.6
+E23,Original,None,Fixed (20),Erosion + Dilation,3x3,Connected Components,64.4
+E24,Original,None,Fixed (20),Dilation + Erosion,3x3,Connected Components,392.1
+E25,Original,None,Fixed (20),Opening + Closing,5x5,Connected Components,16.8
+E26,Original,None,Fixed (20),Closing + Opening,5x5,Connected Components,5.6
+E27,Original,None,Fixed (20),Erosion + Dilation,5x5,Connected Components,35.7
+E28,Original,None,Fixed (20),Dilation + Erosion,5x5,Connected Components,175.4
+E29,Original,None,Fixed (20),Closing + Opening,5x5; Threshold=0.2,Watershed,2.2
+E30,Original,None,Fixed (20),Closing + Opening,5x5; Threshold=0.3,Watershed,3.0
+E31,Original,None,Fixed (20),Closing + Opening,5x5; Threshold=0.4,Watershed,4.3
+E32,Original,None,Fixed (20),Closing + Opening,5x5; Threshold=0.5,Watershed,9.3
+P5,Original,Gaussian 5x5,Fixed (20),Closing + Opening,5x5,Connected Components,1.7
+P1,Original,None,Fixed (20),Closing + Opening,5x5; Threshold=0.2,Watershed,2.2
+P2,Original,None,Fixed (20),Closing + Opening,5x5; Threshold=0.3,Watershed,3.0
+P3,Original,None,Fixed (20),Closing + Opening,5x5; Threshold=0.4,Watershed,4.3
+P4,Original,None,Fixed (20),Closing + Opening,5x5,Connected Components,5.6
+P6,Original,Gaussian 5x5,Otsu,Closing + Opening,5x5,Connected Components,6.8

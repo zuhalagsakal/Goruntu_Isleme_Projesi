@@ -1,0 +1,18 @@
+{
+    "Pipeline": "P1",
+    "Intensity": "Original",
+    "Filter": "None",
+    "Segmentation": "Fixed",
+    "Fixed_Threshold": 20,
+    "Morphology": [
+        "Closing",
+        "Opening"
+    ],
+    "Kernel_Size": 5,
+    "Counting": "Watershed",
+    "Watershed_Threshold": 0.2,
+    "Distance_Type": "DIST_L2",
+    "Distance_Mask_Size": 5,
+    "Dilation_Kernel_Size": 3,
+    "Dilation_Iterations": 2
+}
